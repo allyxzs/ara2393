@@ -14,7 +14,9 @@ Mapeie caminhos iluminados e anote ofuscamento sem avaliar segurança elétrica.
 
 ## Capturas e demonstração
 
-<!-- real-demo -->
+![Screenshot](assets/screen.png)
+
+![Demo](assets/demo.gif)
 
 Capturas reais são geradas pelo [workflow de testes](https://github.com/allyxzs/ara2393/actions).
 
